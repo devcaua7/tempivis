@@ -1,0 +1,18 @@
+export const COLORS = {
+  primary: '#8CC0EB',
+  coolWhite: '#EEF4FB',
+  cardBg: '#EEF4FB',
+  surface: '#F4F9FF',
+  textPrimary: '#1B2F45',
+  textSecondary: '#4E7499',
+  textMuted: '#7EA8C8',
+  error: '#D94F4F',
+  errorBg: '#FFF0F0',
+  warningText: '#7A5C00',
+  warningBg: '#FFF8E1',
+  white: '#FFFFFF',
+  border: '#D0E6F7',
+  buttonBg: '#FFFFFF',
+  buttonText: '#1B2F45',
+  overlay: 'rgba(27, 47, 69, 0.08)',
+};
